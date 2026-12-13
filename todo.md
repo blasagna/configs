@@ -4,20 +4,17 @@ fedora start page with links to docs
 https://fedoraproject.org/start/
 
 ## todo
-- [x] ghostty
-- [x] git
-- [x] ssh keys
-- [x] github
-- [x] minerva2 server ssh
-- [x] vimrc
-- [x] tmux.conf
-- [x] netbird
-- [x] kde connect
-- [x] vs code
-- [x] gemini cli
-- [x] rust, cargo
-- [x] eza, ripgrep, bat, yazi, fzf
-- [x] feedr rss, https://github.com/bahdotsh/feedr
-- [x] python, pixi
-- [x] cpp, cmake, ninja, clang-form, vcpkg
-- [x] c#
+- [] ghostty
+- [] git
+- [] ssh keys
+- [] github
+- [] vimrc
+- [] tmux.conf
+- [] tailscale
+- [] vs code
+- [] agents: claude code, muse code, google antigravity
+- [] rust, cargo
+- [] eza, ripgrep, bat, yazi, fzf
+- [] python, pixi, uv
+- [] cpp, cmake, ninja, clang-format
+- [] c#
